@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Premium Steakhouse</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    .hero {
+      background: linear-gradient(to left, #00000059, #000000c0),
+        url("./media/a8c785c2-a289-49dd-babe-b08a2951328b.png") center/cover no-repeat;
+      height: 100vh;
+      color: white;
+      display: flex;
+      align-items: center;
+    }
+
+    .menu-section {
+      background: url("./media/brown.png") center/cover no-repeat;
+    }
+
+    .reservation-section {
+      background: url("./media/brown.png") center/cover no-repeat;
+      color: white;
+    }
+
+    .contact-section {
+      background: linear-gradient(to bottom, rgb(198,183,109), rgb(125,117,72), rgb(28,27,27));
+      color: white;
+    }
+
+    .contact-icons a {
+      color: black;
+      background: white;
+      border-radius: 50%;
+      width: 45px;
+      height: 45px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 10px;
+    }
+
+    .contact-icons a:hover {
+      background: linear-gradient(to right, white, gray);
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-warning fixed-top shadow-sm">
+    <div class="container">
+      <a class="navbar-brand" href="#"><img src="./media/Chef-restaurant-logo-by-DEEMKA-STUDIO-4-removebg-preview.png" alt="Logo" height="60"></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse justify-content-end " id="navbarNav">
+        <ul class="navbar-nav text-center">
+          <li class="nav-item"><a class="nav-link fw-semibold text-black" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-black" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-black" href="#reservation">Reservation</a></li>
+          <li class="nav-item"><a class="nav-link fw-semibold text-black" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="container text-start">
+      <h1 class="display-3 fw-bold">A Premium <br> & Authentic <br> <span class="text-warning">Steakhouse</span></h1>
+      <a href="./media/menu.png" class="btn btn-warning fw-bold px-4 py-2 mt-4">View Menu</a>
+    </div>
+  </section>
+
+  <!-- Menu Section -->
+  <section class="menu-section text-center py-5" id="menu">
+    <div class="container">
+      <h2 class="text-white fw-bold mb-5">MENU</h2>
+      <div class="row g-4">
+        <!-- MEAT -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-transparent text-white border-0 flex-fill shadow">
+            <img src="https://www.safefood.net/getmedia/94101697-3c3f-4fe1-8ae8-5b595d3814ba/medium-rare-steak.jpg?width=2000&height=1333&ext=.jpg"
+              class="card-img-top" style="height: 250px; object-fit: cover;" alt="Meat">
+            <div class="card-body">
+              <h5 class="fw-bold">MEAT</h5>
+              <ul class="list-unstyled">
+                <li>Grilled Steak</li>
+                <li>BBQ Ribs</li>
+                <li>Lamb Chops</li>
+                <li>Chicken Wings</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- MANDHI -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-transparent text-white border-0 flex-fill shadow">
+            <img src="https://b.zmtcdn.com/data/pictures/5/21206855/247eb31f2e5c3b85dfc2d8478037c445_featured_v2.jpg"
+              class="card-img-top" style="height: 250px; object-fit: cover;" alt="Mandhi">
+            <div class="card-body">
+              <h5 class="fw-bold">MANDHI</h5>
+              <ul class="list-unstyled">
+                <li>Chicken Mandhi</li>
+                <li>Beef Mandhi</li>
+                <li>Lamb Mandhi</li>
+                <li>Veg Mandhi</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <!-- DRINKS -->
+        <div class="col-md-4 d-flex">
+          <div class="card bg-transparent text-white border-0 flex-fill shadow">
+            <img src="https://kikiluxxa.com/wp-content/uploads/2024/06/2.jpg"
+              class="card-img-top" style="height: 250px; object-fit: cover;" alt="Drinks">
+            <div class="card-body">
+              <h5 class="fw-bold">DRINKS</h5>
+              <ul class="list-unstyled">
+                <li>Beer</li>
+                <li>Juice</li>
+                <li>Coffee</li>
+                <li>Soda</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reservation Section -->
+  <section class="reservation-section text-center py-5" id="reservation">
+    <div class="container">
+      <h2 class="fw-bold mb-3">MAKE A RESERVATION</h2>
+      <p class="mb-5">Select your party size, date, and time for your reservation.</p>
+      <form class="row justify-content-center g-3">
+        <div class="col-md-3"><input type="text" class="form-control" placeholder="Party size"></div>
+        <div class="col-md-3"><input type="date" class="form-control"></div>
+        <div class="col-md-3"><input type="time" class="form-control"></div>
+        <div class="col-12 mt-4"><button class="btn btn-light px-5">SUBMIT</button></div>
+      </form>
+      <div class="row justify-content-center mt-4 g-2">
+        <div class="col-auto"><button class="btn btn-outline-light">08:00 AM</button></div>
+        <div class="col-auto"><button class="btn btn-outline-light">09:00 AM</button></div>
+        <div class="col-auto"><button class="btn btn-outline-light">10:00 AM</button></div>
+        <div class="col-auto"><button class="btn btn-outline-light">12:00 PM</button></div>
+        <div class="col-auto"><button class="btn btn-outline-light">02:00 PM</button></div>
+        <div class="col-auto"><button class="btn btn-outline-light">07:00 PM</button></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section text-center py-5" id="contact">
+    <div class="container">
+      <h2 class="fw-bold mb-5">CONTACT</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form>
+            <div class="mb-3"><label class="form-label">First Name</label><input type="text" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label">Email</label><input type="email" class="form-control" required></div>
+            <div class="mb-3"><label class="form-label">Phone</label><input type="tel" class="form-control"></div>
+            <div class="mb-3"><label class="form-label">Message</label><textarea class="form-control" rows="4" required></textarea></div>
+            <button type="submit" class="btn btn-light w-100">Send Message</button>
+          </form>
+          <div class="text-center mt-4 contact-icons">
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/ig._dot_op"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
